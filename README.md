@@ -1,4 +1,4 @@
-# 🚨 AI Incident Triage Agent
+# AI Incident Triage Agent
 
 An AI-powered agent that ingests production alerts, uses an LLM to determine
 severity and root cause, automatically files tickets, notifies the right team
@@ -7,6 +7,20 @@ end-to-end in Python with FastAPI, LangChain, SQLite, and Groq's hosted
 Llama 3.3 70B as the AI brain.
 
 ---
+## Screenshots
+
+### Submit & Triage
+![Triage Result](docs/images/triage-result.png)
+
+### Live Incidents Dashboard
+![Live Incidents](docs/images/dashboard-incidents.png)
+
+### Analytics
+![Analytics](docs/images/dashboard-analytics.png)
+
+### Auto-generated REST API Docs (Swagger)
+![API Docs](docs/images/api-docs.png)
+
 
 ## Architecture
 

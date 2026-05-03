@@ -31,7 +31,7 @@ REQUEST_TIMEOUT = 90.0  # triage can take a few seconds
 
 st.set_page_config(
     page_title="AI Incident Triage Agent",
-    page_icon="🚨",
+    page_icon="",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -109,7 +109,7 @@ def backend_is_up() -> bool:
 
 def render_sidebar() -> None:
     """Render the always-visible sidebar with stats and system status."""
-    st.sidebar.title("🚨 Triage Console")
+    st.sidebar.title("Triage Console")
     st.sidebar.caption(f"API: `{API_BASE_URL}`")
 
     if backend_is_up():
@@ -181,7 +181,7 @@ def render_submit_tab() -> None:
             key="submit_description",
         )
 
-        submit = st.button("🚀 Triage incident", type="primary", use_container_width=True)
+        submit = st.button("Triage incident", type="primary", use_container_width=True)
 
     if not submit:
         return
@@ -417,7 +417,7 @@ def render_analytics_tab() -> None:
 def main() -> None:
     render_sidebar()
 
-    st.title("🚨 AI Incident Triage Agent")
+    st.title(" AI Incident Triage Agent")
     st.caption(
         "Submit production alerts, get an LLM-driven triage decision, "
         "and route to the right team automatically."
