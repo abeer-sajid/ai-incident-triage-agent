@@ -11,12 +11,14 @@ Llama 3.3 70B as the AI brain.
 
 ### Submit & Triage
 ![Triage Result](docs/images/triage-result.png)
+![Triage Result](docs/images/triage-result2.png)
 
 ### Live Incidents Dashboard
 ![Live Incidents](docs/images/dashboard-incidents.png)
 
 ### Analytics
 ![Analytics](docs/images/dashboard-analytics.png)
+![Analytics](docs/images/dashboard-analytics2.png)
 
 ### Auto-generated REST API Docs (Swagger)
 ![API Docs](docs/images/api-docs.png)
